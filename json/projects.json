@@ -8,7 +8,7 @@
   },
   {
     "title": "Healthcare Compliance Monitoring Platform",
-    "tech": "Cloud ELT · Embedded PowerBI · KPI modeling · AI Insights",
+    "tech": "Cloud ELT · Fabric · KPI modeling · AI Insights",
     "lead": "Architect of an embedded analytics product within a correctional healthcare EHR targeting compliance and operational monitoring.",
     "accomplishments": [
       "Managed a team building cloud-native ELT pipelines and embedded dashboards surfaced inside the EHR.",
