@@ -1,7 +1,7 @@
 [ {
     "title": "Quality Decision Intelligence Engine - Medical Devices",
     "tech": "Python · PandasAI · Model Deployment",
-    "lead": "Deployed QDI (Quality Decision Intelligence, pronounced 'cutie'), a secure locally-hosted LLM interface supporting executive decisions against operational data.",
+    "lead": "Deployed QDI (Quality Decision Intelligence, pronounced 'cutie'), a secure locally-hosted LLM interface concept supporting executive decisions against operational data.",
     "accomplishments": [
       "Tuned delivery based on collaboration with executive stakeholders over data quality pain points and manual processes."
     ]
@@ -101,7 +101,7 @@
   },
   {
     "title": "Custom CRM/SIS Deployment",
-    "tech": "Python · SQL Server",
+    "tech": ".NET · SQL Server· C#",
     "lead": "Built a custom enterprise software ecosystem in support of edtech business operations.",
     "accomplishments": [
     ],
